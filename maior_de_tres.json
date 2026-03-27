@@ -1,0 +1,30 @@
+[
+  {
+    "keyword": "E",
+    "timestamp": "2026-03-19 21:42:53",
+    "file": "maior_de_tres.js",
+    "line": 2,
+    "column": 5
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-19 21:45:34",
+    "file": "maior_de_tres.js",
+    "line": 3,
+    "column": 5
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-19 22:04:02",
+    "file": "maior_de_tres.js",
+    "line": 7,
+    "column": 5
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-19 22:04:21",
+    "file": "maior_de_tres.js",
+    "line": 9,
+    "column": 5
+  }
+]
